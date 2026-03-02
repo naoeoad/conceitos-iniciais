@@ -1,0 +1,10 @@
+URL:poussi a função de ser um localizador e indetificador de recursos na web
+
+TCP: responsável por garantir a entrega confiável dos pacotes de dados ao destino 
+
+IP: esse protocolo atribui um endereço exclusivo a cada dispositivo conectado á internet
+
+HTTP: e a comunicação do cliente-servidor,manipulação de dados,segurança e otimização de performance em aplicações web
+
+DNS: função de converter um nome de domínio como "www.netflix" em um endereço de Ip
+
